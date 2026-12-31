@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-12T23:00:38+09:00",
+  "updated_at": "2027-01-01T02:23:56+09:00",
   "source": "Derived copy of Notion 자산 대장 + 업무함 and .claude/people.md. Notion is the source of truth. null metrics = Analyst to compute (not yet in Notion).",
   "assets": [
     {
@@ -120,11 +120,12 @@
       "id": "minsung-jean",
       "name": "Minsung Jean",
       "role": "Analyst",
-      "current_asset_id": "HQ",
-      "activity": "idle",
-      "task_title": null,
-      "due": null,
-      "notion_task_url": null
+      "current_asset_id": "UK-01",
+      "activity": "working",
+      "task_title": "U7 Delvin break — note not in, JH Monday (cut scope)",
+      "due": "2026-11-28",
+      "notion_task_url": "https://app.notion.com/p/42623b2eba2a8145ab71c9b85a19c5a1",
+      "assigned_by": "Senior Associate"
     },
     {
       "id": "hannah-cole",
